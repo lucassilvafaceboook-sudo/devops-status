@@ -29,3 +29,14 @@ Dockerfile, Compose, script de ambiente, CI, CD, Terraform e runbook são sua at
 
 ## Uso de IA
 Preserve [AGENTS.md](AGENTS.md), CLAUDE.md, GEMINI.md e .github/copilot-instructions.md ao copiar ou versionar o projeto. O AGENTS.md contém o protocolo de tutoria socrática: utilize a IA para entender, diagnosticar e revisar suas tentativas, sem delegar a solução avaliada. Caso a ferramenta não descubra as instruções automaticamente, compartilhe o AGENTS.md no início do chat. O protocolo é uma orientação pública; cabe a você compreender, implementar e demonstrar cada marco.
+
+
+## Objetivo do projeto
+
+Este repositório tem como objetivo aplicar na prática o fluxo completo de entrega contínua (DevOps) utilizando a aplicação **Painel de Status**, que exibe o estado operacional de serviços fictícios sem dependências externas.
+
+Ao longo dos marcos da atividade, o foco não está na criação de um frontend complexo, mas na construção e automação da infraestrutura de entrega:
+- Versionamento organizado com *branches* temáticas e *Pull Requests* revisáveis;
+- Automação de testes, *build* e integração contínua (CI) com GitHub Actions;
+- Empacotamento e publicação de imagem de contêiner e *deploy* automatizado;
+- Registro estruturado de evidências reais de execução em `evidencias/M1.md` até `evidencias/M8.md`.
