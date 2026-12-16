@@ -6,5 +6,5 @@ export const services = [
 
 export function availability(items) {
   if (items.length === 0) return 0;
-  return 0;
+  return Math.round(items.filter(item => item.operational).length / items.length * 100);
 }
